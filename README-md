@@ -1,0 +1,20 @@
+# Simulacro de Git de Mario Sánchez Marín
+** Este proyecto consiste en realizar una práctica para aprender Github **
+
+## Páginas de la web
+- `index.html` – Página principal.
+- `programa.html` – Página con la programación de películas.
+- `contacto.html` – Página de contacto.
+
+## Archivos del proyecto
+
+| Fichero | Para qué sirve |
+|---|---|
+| `estilos.css` | Contiene los estilos y el diseño de la página web. |
+| `.gitignore` | Indica qué archivos debe ignorar Git para que no se suban al repositorio. |
+
+## Web publicada
+[Visitar mi página web](https://mariosnchz.github.io/simulacro_git_9811/)
+
+## Repositorio
+[Mi repositorio en GitHub](https://github.com/mariosnchz/simulacro_git_9811)
