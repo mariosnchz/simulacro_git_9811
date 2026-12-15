@@ -1,0 +1,20 @@
+* 3636af7 (HEAD -> main, tag: v1.0, origin/main, origin/HEAD) Revisar pie de página SanchezMarin
+*   04b00f0 Resolver conflicto de correos
+|\  
+| * 54fa611 Update contacto.html
+* | a9b7f4e Cambiar correo de contacto
+|/  
+*   e048949 Resolver el conflicto del eslogan
+|\  
+| * 76622a9 Cambiar eslogan
+* | 297f08a Cambiar horario del cine
+|/  
+* 3df5df1 arreglos
+*   ec6e794 Merge pull request #1 from mariosnchz/novedades
+|\  
+| * e3eef83 (origin/novedades) la proxima pelicula
+|/  
+* 01918f7 mi pelicula
+* c522d87 Añadir el README
+* a4dc5e6 commit inicial 9811
+* fac66f5 Iniciando
